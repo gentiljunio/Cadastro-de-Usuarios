@@ -1,0 +1,153 @@
+:root {
+    --bg-body: #7fffd4;
+    --bg-card: #ffffff;
+    --text-primary: #003333;
+    --border-color: #cccccc;
+}
+
+[data-theme="dark"] {
+    --bg-body: #121212;
+    --bg-card: #1e1e1e;
+    --text-primary: #f0f0f0;
+    --border-color: #444444;
+    --input-bg: #2d2d2d;
+    --header-table: #333333;
+    --placeholder-color: #ffff;
+}
+
+body {
+    font-family: Arial;
+    background-color: var(--bg-body);
+    color: var(--text-primary);
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+h2{
+    text-align:center;
+    margin-top: -20px;
+    font-size:28px;
+    font-weight:600;
+    color:var(--text-primary);
+    letter-spacing:1px;
+}
+
+.container {
+    max-width: 800px;
+    padding: 40px;
+    background: var(--bg-card);
+    border-radius: 8px;
+    box-shadow: 8px 8px 8px 0px rgba(0,0,0,0.6);
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 8px;
+    border-radius: 10px;
+    border:1px solid var(--border-color);
+}
+
+button {
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    border:1px solid var(--border-color);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 10px;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.button-acoes {
+    display: flex;
+    gap: 8px;
+}
+
+footer {
+    background-color: #003333;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+header {
+    display: flex;
+    justify-content: flex-end;
+    margin: 20px auto;
+}
+
+#theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px;
+    width: 50px;
+    height: 50px;
+
+    cursor: pointer;
+
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+
+    border-radius: 8px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+#theme-toggle span {
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+#theme-toggle small {
+    font-size: 8px;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+#theme-toggle:hover {
+    transform: scale(1.1);
+}
+
+.acoes-buttons {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-start;
+}
+
+.acoes-buttons button {
+    white-space: nowrap;
+    margin: 0;
+}
